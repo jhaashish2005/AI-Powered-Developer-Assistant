@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Developer Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>AI Developer Assistant</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Repositories</a></li>
+            <li><a href="#">Profile</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>AI-Powered Developer Assistant</h1>
+        <p>
+            Upload repositories, review code,
+            generate documentation and chat
+            with your codebase using AI.
+        </p>
+
+        <button id="startBtn">
+            Get Started
+        </button>
+    </section>
+
+    <section class="dashboard">
+
+        <div class="card">
+            <h3>Total Repositories</h3>
+            <p id="repoCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Reviews</h3>
+            <p id="reviewCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Documents Generated</h3>
+            <p id="docCount">0</p>
+        </div>
+
+    </section>
+
+    <section class="upload">
+
+        <h2>Upload Repository</h2>
+
+        <input type="file" id="repoFile">
+
+        <button onclick="uploadRepo()">
+            Upload
+        </button>
+
+        <p id="status"></p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
